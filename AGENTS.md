@@ -1,10 +1,10 @@
 # AGENTS.md
 
 ## Commands
-- `yarn dev` - Start development server (localhost:4321)
-- `yarn build` - Build production site to ./dist/
-- `yarn db:generate` - Generate Prisma client after schema changes
-- `astro check` - TypeScript check
+- `bun dev` - Start development server (localhost:4321)
+- `bun run build` - Build production site to ./dist/
+- `bun run db:generate` - Generate Prisma client after schema changes
+- `bunx astro check` - TypeScript check
 - No test framework configured
 
 ## Architecture
