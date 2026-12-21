@@ -4,7 +4,6 @@ COPY package.json bun.lock ./
 RUN bun install --frozen-lockfile
 COPY . .
 RUN bun run db:generate
-RUN --mount=type=secret,id=DATABASE_URL,env=DATABASE_URL bunx prisma migrate deploy
 RUN bun run build
 RUN rm -rf node_modules && bun install --production --frozen-lockfile
 
