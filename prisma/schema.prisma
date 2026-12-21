@@ -1,12 +1,10 @@
 generator client {
-  provider   = "prisma-client"
-  output     = "../src/prisma/generated"
-  engineType = "client"
+  provider = "prisma-client"
+  output   = "../src/prisma/generated"
 }
 
 datasource db {
   provider = "postgresql"
-  url      = env("DATABASE_URL")
 }
 
 model User {

@@ -101,7 +101,7 @@ function formatTime(seconds: number): string {
         <div class="field">
           <strong>Hackatime Projects:</strong> {sub.hackatimeProjectNames}
           {hackatimeTimes.has(sub.id) && (
-            <span class="hackatime-time">({formatTime(hackatimeTimes.get(sub.id)!)} total = {Math.floor(hackatimeTimes.get(sub.id)! / SECONDS_PER_TILE)} tiles)</span>
+            <span class="hackatime-time">({formatTime(hackatimeTimes.get(sub.id) ?? 0)} total = {Math.floor(hackatimeTimes.get(sub.id) ?? 0 / SECONDS_PER_TILE)} tiles)</span>
           )}
         </div>
         {sub.reviewerFeedback && (
@@ -117,7 +117,7 @@ function formatTime(seconds: number): string {
             <div class="approve-row">
               <label class="override-label">
                 Override mins:
-                <input type="number" name="overrideMinutes" min="0" step="1" value={hackatimeTimes.has(sub.id) ? Math.round(hackatimeTimes.get(sub.id)! / 60).toString() : ""} class="override-input" />
+                <input type="number" name="overrideMinutes" min="0" step="1" value={hackatimeTimes.has(sub.id) ? Math.round(hackatimeTimes.get(sub.id) ?? 0 / 60).toString() : ""} class="override-input" />
               </label>
               <button type="submit" class="btn btn-approve">Approve</button>
             </div>
