@@ -5,7 +5,7 @@ import { BEGIN_DATE, SECONDS_PER_TILE } from "../../config";
 import { jsonResponse } from "../../lib/api-util";
 import prisma from "../../lib/prisma";
 
-const hackatime = new Hackatime(import.meta.env.HACKATIME_ADMIN_KEY);
+const hackatime = new Hackatime(process.env.HACKATIME_ADMIN_KEY);
 
 export interface ApiHackatimeProjectsResponse {
     projects: ApiHackatimeProject[];

@@ -1,6 +1,6 @@
 const HCA_BASE_URL = "https://auth.hackclub.com";
-const HCA_CLIENT_ID = import.meta.env.HCA_CLIENT_ID;
-const HCA_CLIENT_SECRET = import.meta.env.HCA_CLIENT_SECRET;
+const HCA_CLIENT_ID = process.env.HCA_CLIENT_ID;
+const HCA_CLIENT_SECRET = process.env.HCA_CLIENT_SECRET;
 
 const HCA_SCOPES = "openid profile email name slack_id address birthdate verification_status";
 

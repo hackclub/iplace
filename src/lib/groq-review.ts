@@ -3,7 +3,7 @@ import { parseGitHubRepo, listRepoFiles, readRepoFile, type RepoRef } from "./gi
 import { safeFetchText } from "./safe-fetch";
 import { groqChatCompletion, GroqRateLimitError, GroqRequestError } from "./groq-throttle";
 
-const GROQ_API_KEY = import.meta.env.GROQ_API_KEY;
+const GROQ_API_KEY = process.env.GROQ_API_KEY;
 const MODEL = "openai/gpt-oss-120b";
 
 // Kept small: openai/gpt-oss-120b is capped at 8000 tokens/minute on Groq's free tier,

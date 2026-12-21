@@ -9,7 +9,7 @@ export const GET: APIRoute = async ({ url, redirect }) => {
     return new Response("Missing authorization code", { status: 400 });
   }
 
-  const base = import.meta.env.PUBLIC_BASE_URL || url.origin;
+  const base = process.env.PUBLIC_BASE_URL || url.origin;
   const redirectUri = new URL("/auth/callback", base).toString();
 
   try {

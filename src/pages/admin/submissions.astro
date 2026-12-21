@@ -15,7 +15,7 @@ const submissions = await prisma.submission.findMany({
 });
 
 // Fetch Hackatime times for pending submissions
-const hackatime = new Hackatime(import.meta.env.HACKATIME_ADMIN_KEY);
+const hackatime = new Hackatime(process.env.HACKATIME_ADMIN_KEY);
 const hackatimeTimes = new Map<number, number>(); // submission id -> total seconds
 
 for (const sub of submissions) {

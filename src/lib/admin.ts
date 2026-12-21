@@ -3,7 +3,7 @@ import { getUserFromRequest, notAuthedResponse } from "./auth";
 import { jsonError } from "./api-util";
 
 export function getAdminSlackIds(): string[] {
-  return (import.meta.env.ADMIN_SLACK_IDS || "")
+  return (process.env.ADMIN_SLACK_IDS || "")
     .split(";")
     .map((s: string) => s.trim())
     .filter(Boolean);

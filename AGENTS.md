@@ -20,6 +20,6 @@
 - **Naming**: camelCase for variables/functions, PascalCase for interfaces/types
 - **Database**: Access via Prisma client, prefer centralized prisma instance in `src/lib/prisma.ts`
 - **API**: Use Astro APIRoute type, return JSON responses with `new Response(JSON.stringify())`
-- **Config**: Constants in `src/config.ts`, environment variables via `import.meta.env`
+- **Config**: Constants in `src/config.ts`, environment variables via `process.env` (read at runtime; `import.meta.env` is inlined at build time)
 - **Error handling**: Explicit error throwing with descriptive messages
 - **Comments**: JSDoc for interfaces and complex functions

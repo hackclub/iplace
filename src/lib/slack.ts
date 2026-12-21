@@ -1,4 +1,4 @@
-const SLACK_BOT_TOKEN = import.meta.env.SLACK_BOT_TOKEN;
+const SLACK_BOT_TOKEN = process.env.SLACK_BOT_TOKEN;
 
 // Cache Slack display names for 10 minutes
 const nameCache = new Map<string, { name: string; expiresAt: number }>();

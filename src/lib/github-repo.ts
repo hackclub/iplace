@@ -1,4 +1,4 @@
-const GITHUB_TOKEN = import.meta.env.GITHUB_TOKEN;
+const GITHUB_TOKEN = process.env.GITHUB_TOKEN;
 
 export interface RepoRef {
   owner: string;
